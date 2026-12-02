@@ -78,6 +78,7 @@ spec:
         - application: {{revalidatorApp}}
         - application: navno-xp-archive
         - application: navno-xp-archive-dev3
+        - application: navno-cms-archive-ingestion
   resources:
   {{#with resources}}
     requests:
