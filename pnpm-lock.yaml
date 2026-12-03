@@ -240,8 +240,8 @@ catalogs:
       specifier: 4.6.1
       version: 4.6.1
     '@navikt/nav-office-reception-info':
-      specifier: 2.0.4
-      version: 2.0.4
+      specifier: 2.1.0
+      version: 2.1.0
     '@navikt/next-logger':
       specifier: 5.0.2
       version: 5.0.2
@@ -656,7 +656,7 @@ importers:
         version: 4.6.1(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@navikt/nav-office-reception-info':
         specifier: 'catalog:'
-        version: 2.0.4(@navikt/aksel-icons@8.23.1)(@navikt/ds-css@8.23.1)(@navikt/ds-react@8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 2.1.0(@navikt/aksel-icons@8.23.1)(@navikt/ds-css@8.23.1)(@navikt/ds-react@8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/next-logger':
         specifier: 'catalog:'
         version: 5.0.2(next@16.4.6(@babel/core@7.29.7(supports-color@5.5.0))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(pino@10.4.0)
@@ -2493,8 +2493,9 @@ packages:
       html-react-parser: '>=5.x'
       react: '>=17.x'
 
-  '@navikt/nav-office-reception-info@2.0.4':
-    resolution: {integrity: sha512-NM7dHimBb70jDgvaXq64yQsrBbQH6jzEO4+A/CtkdZUd4PabuGOsaKsxu1zUMgA1W2NG+AOLpZkEyaHk8okaVQ==, tarball: https://npm.pkg.github.com/download/@navikt/nav-office-reception-info/2.0.4/b810e650e143eb7e5b2f63d0f22d11389e8c5fe4}
+  '@navikt/nav-office-reception-info@2.1.0':
+    resolution: {integrity: sha512-Xfzq97+mNsKdVVmiyYKymBu0Wdj9PHLewabH5XshNGXbeXp9wGECmhk2HmCyJ5ohZUo3dJA5f/YKLBQkNJJLCw==, tarball: https://npm.pkg.github.com/download/@navikt/nav-office-reception-info/2.1.0/a381e93a1eb021840ae164eec3700f41206587ec}
+    engines: {node: 24 || 26}
     peerDependencies:
       '@navikt/aksel-icons': ^8.0.0
       '@navikt/ds-css': ^8.0.0
@@ -10476,7 +10477,7 @@ snapshots:
       js-cookie: 3.0.8
       react: 19.3.1
 
-  '@navikt/nav-office-reception-info@2.0.4(@navikt/aksel-icons@8.23.1)(@navikt/ds-css@8.23.1)(@navikt/ds-react@8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@navikt/nav-office-reception-info@2.1.0(@navikt/aksel-icons@8.23.1)(@navikt/ds-css@8.23.1)(@navikt/ds-react@8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@navikt/aksel-icons': 8.23.1
       '@navikt/ds-css': 8.23.1
