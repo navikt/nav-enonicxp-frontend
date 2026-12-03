@@ -13,7 +13,7 @@ catalog:
   '@navikt/ds-css': 8.23.1
   '@navikt/ds-react': 8.23.1
   '@navikt/nav-dekoratoren-moduler': 4.6.1
-  '@navikt/nav-office-reception-info': 2.0.4
+  '@navikt/nav-office-reception-info': 2.0.5-beta.1
   '@navikt/next-logger': 5.0.2
   '@next/bundle-analyzer': 16.4.6
   '@next/eslint-plugin-next': 16.4.6
