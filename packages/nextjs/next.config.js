@@ -73,6 +73,7 @@ const csp = async () => {
     ];
 
     const envMap = {
+        localhost: 'localhost',
         dev1: 'dev',
         dev2: 'beta',
         prod: 'prod',
@@ -104,24 +105,20 @@ const csp = async () => {
         directives['default-src'].push('ws:');
         directives['connect-src'].push('ws:');
         directives['script-src'].push(UNSAFE_INLINE, UNSAFE_EVAL);
-
-        if (isLocal) {
-            const decoratorViteOrigin = 'http://localhost:5173';
-            directives['script-src'].push(decoratorViteOrigin);
-            directives['script-src-elem'].push(decoratorViteOrigin, UNSAFE_INLINE);
-            directives['connect-src'].push(decoratorViteOrigin);
-        }
     }
 
-    // The decorator fallback drops the frontend's script allowlist, breaking inline preview.
-    if (isLocal) {
-        return getCSP({ directives });
-    }
-
-    return buildCspHeader(directives, {
+    const cspHeader = await buildCspHeader(directives, {
         env: envMap[process.env.ENV],
         localUrl: process.env.DECORATOR_URL,
     });
+
+    // The library's fetch-failure fallback drops script-src, breaking Content Studio preview.
+    if (isLocal && !cspHeader.includes('script-src ')) {
+        console.warn('Decorator CSP unavailable; using frontend CSP for local preview.');
+        return getCSP({ directives });
+    }
+
+    return cspHeader;
 };
 
 const isFailover = process.env.IS_FAILOVER_INSTANCE === 'true';
