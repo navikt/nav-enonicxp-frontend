@@ -104,6 +104,13 @@ const csp = async () => {
         directives['default-src'].push('ws:');
         directives['connect-src'].push('ws:');
         directives['script-src'].push(UNSAFE_INLINE, UNSAFE_EVAL);
+
+        if (isLocal) {
+            const decoratorViteOrigin = 'http://localhost:5173';
+            directives['script-src'].push(decoratorViteOrigin);
+            directives['script-src-elem'].push(decoratorViteOrigin, UNSAFE_INLINE);
+            directives['connect-src'].push(decoratorViteOrigin);
+        }
     }
 
     // The decorator fallback drops the frontend's script allowlist, breaking inline preview.
