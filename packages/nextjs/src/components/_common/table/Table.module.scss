@@ -1,5 +1,6 @@
 .tableWrapper {
     overflow-x: auto;
+    page-break-inside: avoid;
 
     // Content Studio tends to insert p-tags everywhere, which adds unwanted margins in table cells
     p:last-child {
