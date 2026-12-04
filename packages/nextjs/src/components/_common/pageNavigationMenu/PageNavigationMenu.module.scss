@@ -3,6 +3,10 @@
 
 .pageNavigationMenu {
     margin-top: var(--ax-space-36);
+
+    @media print {
+        display: none;
+    }
 }
 
 .heading {

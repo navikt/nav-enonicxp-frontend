@@ -80,6 +80,10 @@
         @include contactBackground();
         padding-top: var(--ax-space-80);
 
+        @media print {
+            display: none;
+        }
+
         .contentWrapper {
             margin-left: auto;
             margin-right: auto;
