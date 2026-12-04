@@ -55,6 +55,14 @@ table {
     }
 }
 
+@media print {
+    :is(.aksel-button[href], .aksel-link) {
+        display: inline;
+        padding: unset;
+        text-decoration: underline;
+    }
+}
+
 // Catch-all to prevent unnecessary margin-bottom whitespace
 .layout:last-child,
 .part:last-child {
