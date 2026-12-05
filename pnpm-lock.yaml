@@ -237,8 +237,8 @@ catalogs:
       specifier: 8.23.1
       version: 8.23.1
     '@navikt/nav-dekoratoren-moduler':
-      specifier: 5.0.0-beta.0
-      version: 5.0.0-beta.0
+      specifier: 5.0.0
+      version: 5.0.0
     '@navikt/nav-office-reception-info':
       specifier: 2.1.0
       version: 2.1.0
@@ -510,7 +510,7 @@ importers:
         version: 1.0.1
       '@navikt/nav-dekoratoren-moduler':
         specifier: 'catalog:'
-        version: 5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
+        version: 5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@navikt/next-logger':
         specifier: 'catalog:'
         version: 5.0.2(next@16.4.6(@babel/core@7.29.7(supports-color@5.5.0))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(pino@10.4.0)
@@ -653,7 +653,7 @@ importers:
         version: 8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/nav-dekoratoren-moduler':
         specifier: 'catalog:'
-        version: 5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
+        version: 5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       '@navikt/nav-office-reception-info':
         specifier: 'catalog:'
         version: 2.1.0(@navikt/aksel-icons@8.23.1)(@navikt/ds-css@8.23.1)(@navikt/ds-react@8.23.1(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(dayjs@1.11.23)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -834,7 +834,7 @@ importers:
         version: 1.0.1
       '@navikt/nav-dekoratoren-moduler':
         specifier: 'catalog:'
-        version: 5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
+        version: 5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)
       cookie-parser:
         specifier: 'catalog:'
         version: 1.4.7
@@ -2486,8 +2486,8 @@ packages:
   '@navikt/ds-tokens@8.23.2':
     resolution: {integrity: sha512-ShgPiGRUOCyLEn0w7RpkAZJFUhZSKBDTOIhNJpRUO0zbVP0OzpFERsF2zMrcUv7Bk8DAqosxQeaXSHu+lX+Slg==, tarball: https://npm.pkg.github.com/download/@navikt/ds-tokens/8.23.2/f81e8ca281eeb12b0ed253fb5b7ddd1683a902b5}
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0':
-    resolution: {integrity: sha512-fagqpZcgXcAVuhf+M69fyq+I9x212FQZ+c/VlEs7CZAVEbU+7UAFYADYzy85/xNxyFCGPmOesYnC7dTEtJwF1A==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/5.0.0-beta.0/a2449774c6458643cf06d916107f5373e45dc317}
+  '@navikt/nav-dekoratoren-moduler@5.0.0':
+    resolution: {integrity: sha512-upWsQP3MtYwJ+O0K11OD6DQfopWe2dGu5VGeQQ0MEHnqYdC/gjHu8NMA3LV+z8JYeJnTKtvles6KXkLlWKJUJg==, tarball: https://npm.pkg.github.com/download/@navikt/nav-dekoratoren-moduler/5.0.0/ef077eb2d93b44e607ccb738cfa093bcc29ef798}
     engines: {node: 24.x || 26.x}
     peerDependencies:
       html-react-parser: '>=5.x'
@@ -10469,7 +10469,7 @@ snapshots:
 
   '@navikt/ds-tokens@8.23.2': {}
 
-  '@navikt/nav-dekoratoren-moduler@5.0.0-beta.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)':
+  '@navikt/nav-dekoratoren-moduler@5.0.0(html-react-parser@6.1.10(@types/react@19.3.0)(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@navikt/analytics-types': 0.0.13
       csp-header: 6.4.0
