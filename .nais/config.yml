@@ -66,8 +66,6 @@ spec:
         - application: {{revalidatorApp}}
         - application: {{failoverApp}}
         - application: {{dekoratorenApp}}
-          namespace: personbruker
-        - application: {{dekoratorenApp}}
           namespace: navno
       external:
         {{#each externalHosts as |host|}}
