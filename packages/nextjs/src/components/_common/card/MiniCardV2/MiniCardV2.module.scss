@@ -1,5 +1,6 @@
 .miniCardV2 {
     margin-bottom: var(--ax-space-36);
+    break-inside: avoid;
 
     &:has(+ .miniCardV2) {
         margin-bottom: var(--ax-space-12);
