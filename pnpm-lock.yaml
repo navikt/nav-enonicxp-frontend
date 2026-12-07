@@ -375,8 +375,8 @@ catalogs:
       specifier: 5.3.0
       version: 5.3.0
     express-prom-bundle:
-      specifier: 8.0.0
-      version: 8.0.0
+      specifier: 9.0.0
+      version: 9.0.0
     fuse.js:
       specifier: 7.5.0
       version: 7.5.0
@@ -525,7 +525,7 @@ importers:
         version: 5.3.0(supports-color@5.5.0)
       express-prom-bundle:
         specifier: 'catalog:'
-        version: 8.0.0(prom-client@15.1.3)
+        version: 9.0.0(@prometheus-io/client@0.16.1)
       lru-cache:
         specifier: 'catalog:'
         version: 11.5.3
@@ -846,7 +846,7 @@ importers:
         version: 5.3.0(supports-color@5.5.0)
       express-prom-bundle:
         specifier: 'catalog:'
-        version: 8.0.0(prom-client@15.1.3)
+        version: 9.0.0(@prometheus-io/client@0.16.1)
       http-terminator:
         specifier: 'catalog:'
         version: 3.2.0
@@ -3131,6 +3131,10 @@ packages:
   '@polka/url@1.0.0-next.29':
     resolution: {integrity: sha512-wwQAWhWSuHaag8c4q/KN/vCoeOJYshAIvMQwD4GpSb3OiZklFfvAgmj0VCBBImRpuF/aFgIRzllXlVX93Jevww==}
 
+  '@prometheus-io/client@0.16.1':
+    resolution: {integrity: sha512-XkFPsGFGoSs/UMg/vh0QLDpanl/tsrOV5PLHdpGe8Ho+ir/Llhytr15j6y8ZwLrpIGzK9gTVVpIalA6C4UjUZw==}
+    engines: {node: ^22 || ^24 || >=26}
+
   '@redis/bloom@6.4.0':
     resolution: {integrity: sha512-haBv1OKeJoKxoAxwKEHPDKdoZaLIuWAKNr4VFRF2C3Rjjn7Ese5fijEW6295rMBIyddZfuIOcvH1aZ/yKzy8vQ==}
     engines: {node: '>= 20.0.0'}
@@ -5156,11 +5160,11 @@ packages:
     resolution: {integrity: sha512-0LNuMvs8/5mRYhnCR4k+lGV7fqPMs6Bnksda4S3zsCUmdxBpAn4zU4NNzXdq1pMKe/H4W5t/zVIDSJ/H3e0vDA==}
     engines: {node: ^18.14.0 || ^20.0.0 || ^22.0.0 || >=24.0.0}
 
-  express-prom-bundle@8.0.0:
-    resolution: {integrity: sha512-UHdpaMks6Z/tvxQsNzhsE7nkdXb4/zEh/jwN0tfZSZOEF+aD0dlfl085EU4jveOq09v01c5sIUfjV4kJODZ2eQ==}
-    engines: {node: '>=18'}
+  express-prom-bundle@9.0.0:
+    resolution: {integrity: sha512-L+QSdn4BCTYNCM+njYUzoWqvDRDcZhcSYDuCe4ifTMgqbH5xu2z/y6DcJJM18f2WkHd4TuQh5YgTlqbfw8I7kQ==}
+    engines: {node: '>=22'}
     peerDependencies:
-      prom-client: '>=15.0.0'
+      '@prometheus-io/client': '>=0.16.0'
 
   express@5.3.0:
     resolution: {integrity: sha512-qCqy1xSoaugxOD4IVHb1ZWdkvCF2W3aE2okKouWj8VwJ+ztskSiXoBnCSJqfKT+cVPJhuJqe9YLbY425+Zh00g==}
@@ -10970,6 +10974,11 @@ snapshots:
 
   '@polka/url@1.0.0-next.29': {}
 
+  '@prometheus-io/client@0.16.1':
+    dependencies:
+      '@opentelemetry/api': 1.10.0
+      tdigest: 0.1.3
+
   '@redis/bloom@6.4.0(@redis/client@6.4.0(@opentelemetry/api@1.10.0))':
     dependencies:
       '@redis/client': 6.4.0(@opentelemetry/api@1.10.0)
@@ -13396,11 +13405,11 @@ snapshots:
       jest-mock: 30.5.2
       jest-util: 30.5.1
 
-  express-prom-bundle@8.0.0(prom-client@15.1.3):
+  express-prom-bundle@9.0.0(@prometheus-io/client@0.16.1):
     dependencies:
+      '@prometheus-io/client': 0.16.1
       '@types/express': 5.0.6
       on-finished: 2.4.1
-      prom-client: 15.1.3
       url-value-parser: 2.2.0
 
   express@5.3.0(supports-color@5.5.0):

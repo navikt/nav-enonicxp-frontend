@@ -58,7 +58,7 @@ catalog:
   eslint-plugin-react-hooks: 6.1.0
   eslint-plugin-storybook: 10.6.8
   express: 5.3.0
-  express-prom-bundle: 8.0.0
+  express-prom-bundle: 9.0.0
   fuse.js: 7.5.0
   globals: 17.14.0
   html-react-parser: 6.1.10
