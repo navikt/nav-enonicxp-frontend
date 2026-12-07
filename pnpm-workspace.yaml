@@ -22,7 +22,7 @@ catalog:
   '@storybook/addon-docs': 10.6.8
   '@storybook/nextjs': 10.6.8
   '@storybook/react': 10.6.8
-  '@testing-library/jest-dom': 6.9.1
+  '@testing-library/jest-dom': 8.0.0
   '@testing-library/react': 16.3.3
   '@types/cookie-parser': 1.4.10
   '@types/escape-html': 1.0.4
