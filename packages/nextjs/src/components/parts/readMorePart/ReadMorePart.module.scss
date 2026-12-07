@@ -2,8 +2,6 @@
     margin-bottom: var(--ax-space-36);
 
     &[data-state='open'] {
-        page-break-inside: avoid;
-
         :global(.aksel-read-more__button) {
             position: sticky;
             top: 0px;

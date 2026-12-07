@@ -14,8 +14,6 @@
 
 .item {
     &[data-expanded='true'] {
-        page-break-inside: avoid;
-
         .header {
             position: sticky;
             top: 0px;
