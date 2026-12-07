@@ -85,3 +85,8 @@ body.legacyContentType {
 .part__page-navigation-menu {
     @include common.page-navigation-menu-placement();
 }
+
+@page {
+    margin-top: 2cm;
+    margin-bottom: 2cm;
+}
