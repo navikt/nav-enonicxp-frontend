@@ -7,21 +7,21 @@ catalog:
   '@eslint/compat': 2.1.1
   '@eslint/js': 10.0.1
   '@nais/apm': 0.7.3
-  '@navikt/aksel-icons': 8.23.1
+  '@navikt/aksel-icons': 8.23.2
   '@navikt/browserslist-config': 0.2.0
   '@navikt/client-ip': 1.0.1
-  '@navikt/ds-css': 8.23.1
-  '@navikt/ds-react': 8.23.1
+  '@navikt/ds-css': 8.23.2
+  '@navikt/ds-react': 8.23.2
   '@navikt/nav-dekoratoren-moduler': 5.0.0
   '@navikt/nav-office-reception-info': 2.1.0
   '@navikt/next-logger': 5.0.2
   '@next/bundle-analyzer': 16.4.6
   '@next/eslint-plugin-next': 16.4.6
   '@playwright/test': 1.65.1
-  '@reduxjs/toolkit': 2.15.0
-  '@storybook/addon-docs': 10.6.8
-  '@storybook/nextjs': 10.6.8
-  '@storybook/react': 10.6.8
+  '@reduxjs/toolkit': 2.16.0
+  '@storybook/addon-docs': 10.6.9
+  '@storybook/nextjs': 10.6.9
+  '@storybook/react': 10.6.9
   '@testing-library/jest-dom': 6.9.1
   '@testing-library/react': 16.3.3
   '@types/cookie-parser': 1.4.10
@@ -31,9 +31,9 @@ catalog:
   '@types/js-cookie': 3.0.6
   '@types/lodash.debounce': 4.0.9
   '@types/mock-fs': 4.13.4
-  '@types/node': 26.6.6
+  '@types/node': 26.6.11
   '@types/on-headers': 1.0.4
-  '@types/react': 19.3.0
+  '@types/react': 19.3.3
   '@types/react-collapse': 5.0.4
   '@types/react-dom': 19.3.0
   '@types/react-redux': 7.1.35
@@ -47,16 +47,16 @@ catalog:
   domhandler: 6.0.1
   dotenv: 18.0.10
   esbuild: 0.28.2
-  eslint: 10.15.0
+  eslint: 10.16.0
   eslint-config-next: 16.4.6
-  eslint-config-prettier: 10.1.8
+  eslint-config-prettier: 10.1.9
   eslint-plugin-css-modules: 2.12.0
   eslint-plugin-import: 2.32.0
   eslint-plugin-no-relative-import-paths: 1.7.3
   eslint-plugin-prettier: 5.5.7
   eslint-plugin-react: 7.37.5
   eslint-plugin-react-hooks: 6.1.0
-  eslint-plugin-storybook: 10.6.8
+  eslint-plugin-storybook: 10.6.9
   express: 5.3.0
   express-prom-bundle: 8.0.0
   fuse.js: 7.5.0
@@ -69,9 +69,9 @@ catalog:
   jest-fetch-mock: 4.2.0
   js-cookie: 3.0.8
   jsep: 1.6.0
-  lint-staged: 17.6.2
+  lint-staged: 17.6.3
   lodash.debounce: 4.0.8
-  lru-cache: 11.5.3
+  lru-cache: 11.5.4
   mock-fs: 5.5.0
   next: 16.4.6
   node-cache: 5.1.2
@@ -92,9 +92,9 @@ catalog:
   rss: 1.2.2
   sass: 1.108.2
   schema-dts: 2.1.0
-  sharp: 0.35.5
-  storybook: 10.6.8
-  storybook-addon-pseudo-states: 10.6.8
+  sharp: 0.35.6
+  storybook: 10.6.9
+  storybook-addon-pseudo-states: 10.6.9
   swr: 2.5.1
   ts-jest: 29.4.15
   typescript: 6.0.3
