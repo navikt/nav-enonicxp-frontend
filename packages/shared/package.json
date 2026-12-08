@@ -11,7 +11,7 @@
         "@navikt/next-logger": "catalog:",
         "next": "catalog:",
         "pino": "catalog:",
-        "prom-client": "catalog:",
+        "@prometheus-io/client": "catalog:",
         "redis": "catalog:"
     },
     "devDependencies": {

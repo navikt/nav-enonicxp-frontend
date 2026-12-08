@@ -48,7 +48,7 @@
         "node-cache": "catalog:",
         "p-limit": "catalog:",
         "pino": "catalog:",
-        "prom-client": "catalog:",
+        "@prometheus-io/client": "catalog:",
         "react": "catalog:",
         "react-dom": "catalog:",
         "react-collapse": "catalog:",
