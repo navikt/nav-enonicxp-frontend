@@ -1,4 +1,4 @@
-import { Counter, register } from 'prom-client';
+import { Counter, register } from '@prometheus-io/client';
 
 // The page cache is a funnel of two independent layers. Both talk to Valkey, but they hold
 // different things, under different key prefixes, with different invalidation behaviour. Always
@@ -23,8 +23,10 @@ import { Counter, register } from 'prom-client';
 //   source='xp'     -> fetched from the Enonic XP origin
 //
 export const pageCacheOperationsCounter =
-    (register.getSingleMetric('page_cache_operations_total') as Counter) ??
-    new Counter({
+    (register.getSingleMetric('page_cache_operations_total') as Counter<
+        'operation' | 'layer' | 'source'
+    >) ??
+    new Counter<'operation' | 'layer' | 'source'>({
         name: 'page_cache_operations_total',
         help: 'Total page cache operations, by cache layer and the source which served the operation',
         labelNames: ['operation', 'layer', 'source'],
@@ -37,8 +39,10 @@ export const pageCacheOperationsCounter =
 // reason='timeout' -> the read exceeded CACHE_READ_TIMEOUT_MS
 // reason='error'   -> the client rejected (connection down, parse failure, etc)
 export const pageCacheErrorsCounter =
-    (register.getSingleMetric('page_cache_errors_total') as Counter) ??
-    new Counter({
+    (register.getSingleMetric('page_cache_errors_total') as Counter<
+        'operation' | 'layer' | 'reason'
+    >) ??
+    new Counter<'operation' | 'layer' | 'reason'>({
         name: 'page_cache_errors_total',
         help: 'Total page cache read/write failures, counted as cache misses by the caller',
         labelNames: ['operation', 'layer', 'reason'],

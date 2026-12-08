@@ -1,8 +1,8 @@
-import { Counter, register } from 'prom-client';
+import { Counter, register } from '@prometheus-io/client';
 
 export const blockedRequestsCounter =
-    (register.getSingleMetric('blocked_requests_total') as Counter) ??
-    new Counter({
+    (register.getSingleMetric('blocked_requests_total') as Counter<'reason'>) ??
+    new Counter<'reason'>({
         name: 'blocked_requests_total',
         help: 'Total number of requests blocked by path validation',
         labelNames: ['reason'],

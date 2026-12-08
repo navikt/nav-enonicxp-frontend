@@ -1,4 +1,4 @@
-import { Counter, Gauge, register } from 'prom-client';
+import { Counter, Gauge, register } from '@prometheus-io/client';
 
 export const healthProbeFailuresCounter =
     (register.getSingleMetric('health_probe_failures_total') as Counter) ??

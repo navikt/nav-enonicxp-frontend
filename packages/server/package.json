@@ -27,7 +27,7 @@
         "next": "catalog:",
         "dotenv": "catalog:",
         "on-headers": "catalog:",
-        "prom-client": "catalog:"
+        "@prometheus-io/client": "catalog:"
     },
     "devDependencies": {
         "@types/cookie-parser": "catalog:",
