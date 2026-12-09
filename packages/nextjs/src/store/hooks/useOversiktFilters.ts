@@ -53,7 +53,8 @@ const _getFilteredList = async <ItemType extends OversiktFilterableItem>({
         });
     }
 
-    return getFuseSearchFunc(itemsMatchingToggleFilters, fuseOptions, 0.6).then(
+    // Let Fuse's threshold decide matches; weighted scores should only affect ranking.
+    return getFuseSearchFunc(itemsMatchingToggleFilters, fuseOptions, Infinity).then(
         (fuseSearchFunc) => {
             return fuseSearchFunc(textFilterActual);
         }
