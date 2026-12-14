@@ -14,6 +14,7 @@ jobs:
     with:
       github-environment: prod-gcp:failover
       image-suffix: failover-prod
+      failover-report: true
       env-file: |
         ENV=prod
         NODE_ENV=production
@@ -26,6 +27,7 @@ jobs:
         SEARCH_URL=https://www.nav.no/sok
         FAILOVER_ORIGIN=https://www-failover.nav.no
         IS_FAILOVER_INSTANCE=true
+        FAILOVER_BUILD_REPORT=true
     secrets: inherit
 
   deploy:

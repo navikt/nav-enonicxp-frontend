@@ -4,6 +4,8 @@
     "private": true,
     "scripts": {
         "build": "next build --webpack",
+        "build:failover": "node build-with-report.mjs",
+        "report:failover": "node build-with-report.mjs --report-only",
         "build:storybook": "storybook build",
         "prestorybook": "node playwright/copy-screenshots.js",
         "storybook": "storybook dev -p 6006",

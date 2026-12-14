@@ -9,20 +9,20 @@ ARG GITHUB_PAT
 ARG SERVICE_SECRET
 ARG ENV_FILE
 
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .failover/.npmrc /app/
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml /app/
 RUN npm install --global "$(node -p 'require("./package.json").packageManager.split("+")[0]')"
+COPY .failover/.npmrc /root/.npmrc
 COPY packages/server /app/packages/server/
 COPY packages/nextjs /app/packages/nextjs/
 COPY packages/shared /app/packages/shared/
 
-RUN pnpm install --frozen-lockfile
-RUN rm -f .npmrc
+RUN pnpm install --frozen-lockfile && rm -f /root/.npmrc
 
 COPY ".failover/${ENV_FILE}" /app/.env
 COPY ".failover/${ENV_FILE}" /app/packages/nextjs/.env
 COPY ".failover/${ENV_FILE}" /app/packages/server/.env
 
-RUN pnpm run build
+RUN pnpm run build:failover
 
 
 # --------- Final stage --------

@@ -74,10 +74,18 @@ Github workflows har ikke tilgang til q-miljøer i Nav (feks dev), så imaget m�
 
 - Legg inn relevante secrets lokalt som spesifisert i kommentarene øverst i `.failover/build-dev-failover-image.sh`
 - Husk at du i tillegg må være på naisdevice!
-- Kjør `pnpm run build-and-push-dev-failover dev1|dev2|dev3 ditt-valgte-image-navn`
+- Kjør `pnpm run build-and-push-dev-failover -- --app_env=dev1 --image_tag=ditt-valgte-image-navn` (velg dev1, dev2 eller dev3)
 - Vent på at imaget bygges (det tar normalt 15-20 min)
 - I rapporten vil du få en Digest ("sha256:ab372a...."). Kopier selve sha'en (dvs ikke 'sha256:') til bruk i neste steg.
 - Kjør Github workflow'en `deploy-failover.dev` med dev-miljøet og sha'en som du fikk etter push.
+
+### Byggerapport
+
+Lokale failover-bygg bruker `build:failover` og skriver en kort rapport når Next.js-bygget er ferdig. Prod-failover skriver rapporten i arbeidsflytens post-build-steg, etter vellykket bygg, lint og tester, og viser den også i GitHub Actions-jobbens oppsummering. Vanlige `build`-kommandoer og ordinære dev- og prod-bygg bruker fortsatt `next build --webpack`, uten rapporteringsskriptet.
+
+Varigheten måles rundt Next.js-bygget lokalt og hentes fra Next.js sin byggtrace i prod. Hvis byggtrace mangler, rapporteres varigheten som utilgjengelig.
+
+Rapportert varighet gjelder bare for det statiske Next.js-bygget, ikke hele GHA-workflowen av avhengigheter, serverbygg, Docker-bygg, opplasting eller deploy. Feil ved henting kan også inngå i antallet 404-resultater; disse tallene skal ikke summeres. `complete` betyr at alle forespurte stier er gjort rede for og ingen hentefeil er registrert. `partial` eller `unavailable` betyr at rapporten viser problemer eller mangler grunnlag for en full vurdering. Et vellykket bygg kan fortsatt ha hentefeil, og en fullstendig rapport bekrefter ikke at opplasting, deploy eller den deployede siden fungerer.
 
 Merk at Failover-appen ikke kan brukes direkte, selv om den kjører på egen ingress. Den er sattopp til å blokkere kall utenifra. Istedet vil den vanlige
 NextJS-instansen hente statisk rendret html- og json-innhold fra Failover via API dersom det ikke er mulig å hente fra hverken NextJS sin egen cache, Valkey eller XP.

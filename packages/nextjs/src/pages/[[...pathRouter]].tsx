@@ -4,6 +4,10 @@ import Config from 'config';
 import { fetchPageProps } from 'utils/fetch/fetch-page-props';
 import { isPropsWithContent } from 'types/_type-guards';
 import { fetchPrerenderPaths } from 'utils/fetch/fetch-prerender-paths';
+import {
+    recordFailoverFetchFailure,
+    recordFailoverRequestedPaths,
+} from 'utils/failover-build-report';
 
 // For failover deployments we fully prerender a static version of the site
 // during build-time. For regular app deployments we generate pages on demand
@@ -24,6 +28,7 @@ const getStaticPropsFailover: GetStaticProps = async (context) => {
         return pageProps;
     } catch (error) {
         logger.error('Error fetching page props in failover mode', { error });
+        recordFailoverFetchFailure(context.params?.pathRouter);
         return {
             notFound: true,
         };
@@ -38,6 +43,8 @@ const getStaticPathsFailover = async () => {
         logger.error(msg);
         throw new Error(msg);
     }
+
+    recordFailoverRequestedPaths(contentPaths);
 
     return {
         paths: contentPaths,
