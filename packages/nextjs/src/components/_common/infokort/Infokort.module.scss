@@ -7,6 +7,11 @@
         background-color: var(--ax-bg-accent-soft);
     }
 
+    // Overrides the magenta list markers from DefaultHtmlStyling when the infokort is inside a html area
+    &#{&} li::marker {
+        color: inherit;
+    }
+
     *:last-child {
         margin-bottom: 0;
     }
