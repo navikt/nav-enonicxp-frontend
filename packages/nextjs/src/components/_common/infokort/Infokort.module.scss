@@ -17,6 +17,11 @@
             margin-top: 0;
         }
 
+        ul,
+        ol {
+            padding-left: var(--ax-space-36);
+        }
+
         ul:last-child,
         ol:last-child {
             margin-bottom: 0;
