@@ -7,7 +7,8 @@
         background-color: var(--ax-bg-accent-soft);
     }
 
-    // Overrides list styling from DefaultHtmlStyling when the infokort is inside a html area
+    // Overrides list styling from DefaultHtmlStyling when the infokort is inside a html area.
+    // &#{&} equals .infokort.infokort, which raises specificity to win over DefaultHtmlStyling.
     &#{&} {
         li::marker {
             color: inherit;
