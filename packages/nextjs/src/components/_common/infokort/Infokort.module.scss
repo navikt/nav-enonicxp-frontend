@@ -7,6 +7,28 @@
         background-color: var(--ax-bg-accent-soft);
     }
 
+    // Overrides list styling from DefaultHtmlStyling when the infokort is inside a html area.
+    // &#{&} equals .infokort.infokort, which raises specificity to win over DefaultHtmlStyling.
+    &#{&} {
+        li::marker {
+            color: inherit;
+        }
+
+        li:not(:first-child) {
+            margin-top: 0;
+        }
+
+        ul,
+        ol {
+            padding-left: var(--ax-space-36);
+        }
+
+        ul:last-child,
+        ol:last-child {
+            margin-bottom: 0;
+        }
+    }
+
     *:last-child {
         margin-bottom: 0;
     }
