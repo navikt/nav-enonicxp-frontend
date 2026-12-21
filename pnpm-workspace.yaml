@@ -17,7 +17,7 @@ catalog:
   '@navikt/next-logger': 5.0.2
   '@next/bundle-analyzer': 16.5.1
   '@next/eslint-plugin-next': 16.5.1
-  '@playwright/test': 1.65.2
+  '@playwright/test': 1.66.0
   '@prometheus-io/client': 0.16.1
   '@reduxjs/toolkit': 2.16.0
   '@storybook/addon-docs': 10.6.10
@@ -32,7 +32,7 @@ catalog:
   '@types/js-cookie': 3.0.6
   '@types/lodash.debounce': 4.0.9
   '@types/mock-fs': 4.13.4
-  '@types/node': 26.6.11
+  '@types/node': 26.6.12
   '@types/on-headers': 1.0.4
   '@types/react': 19.3.3
   '@types/react-collapse': 5.0.4
@@ -48,9 +48,9 @@ catalog:
   domhandler: 6.0.1
   dotenv: 18.0.10
   esbuild: 0.28.2
-  eslint: 10.16.0
+  eslint: 10.17.0
   eslint-config-next: 16.5.1
-  eslint-config-prettier: 10.1.9
+  eslint-config-prettier: 10.2.0
   eslint-plugin-css-modules: 2.12.0
   eslint-plugin-import: 2.32.0
   eslint-plugin-no-relative-import-paths: 1.7.3
@@ -62,7 +62,7 @@ catalog:
   express-prom-bundle: 9.0.0
   fuse.js: 7.5.0
   globals: 17.15.0
-  html-react-parser: 6.1.10
+  html-react-parser: 6.1.12
   http-terminator: 3.2.0
   husky: 9.1.7
   jest: 30.5.2
@@ -72,7 +72,7 @@ catalog:
   jsep: 1.6.0
   lint-staged: 17.7.0
   lodash.debounce: 4.0.8
-  lru-cache: 11.5.4
+  lru-cache: 11.6.0
   mock-fs: 5.5.0
   next: 16.5.1
   node-cache: 5.1.2
@@ -81,16 +81,16 @@ catalog:
   p-limit: 7.3.3
   pino: 10.4.0
   pino-pretty: 13.2.0
-  prettier: 3.10.2
+  prettier: 3.10.3
   react: 19.3.1
   react-collapse: 5.1.1
   react-dom: 19.3.1
-  react-error-boundary: 6.1.6
+  react-error-boundary: 6.1.7
   react-movable: 3.4.1
   react-redux: 9.3.1
   redis: 6.4.0
   rss: 1.2.2
-  sass: 1.108.2
+  sass: 1.109.0
   schema-dts: 2.1.0
   sharp: 0.35.6
   storybook: 10.6.10
