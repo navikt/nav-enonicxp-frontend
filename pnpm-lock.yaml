@@ -267,8 +267,8 @@ catalogs:
       specifier: 10.6.10
       version: 10.6.10
     '@storybook/react':
-      specifier: 10.6.10
-      version: 10.6.10
+      specifier: 11.0.2
+      version: 11.0.2
     '@testing-library/jest-dom':
       specifier: 6.9.1
       version: 6.9.1
@@ -765,7 +765,7 @@ importers:
         version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(next@16.5.1(@babel/core@7.29.7(supports-color@5.5.0))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@1.108.2)(sharp@0.35.6(@types/node@26.6.11))(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(supports-color@5.5.0)(svgo@4.1.0)(type-fest@4.41.0)(typescript@6.0.3)(uglify-js@3.19.3)(webpack-hot-middleware@2.26.1)(webpack@5.111.1(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.32)(sharp@0.35.6(@types/node@26.6.11))(svgo@4.1.0)(uglify-js@3.19.3))
       '@storybook/react':
         specifier: 'catalog:'
-        version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(supports-color@5.5.0)(typescript@6.0.3)
+        version: 11.0.2(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.3(supports-color@5.5.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(typescript@6.0.3)
       '@testing-library/jest-dom':
         specifier: 'catalog:'
         version: 6.9.1
@@ -3503,6 +3503,27 @@ packages:
       '@types/react-dom':
         optional: true
       typescript:
+        optional: true
+
+  '@storybook/react@11.0.2':
+    resolution: {integrity: sha512-0lwCZcY5vW6B0hr0d77/uAySkmj1GavntXa63OcL2ydnnMN6QsSh33doOMpwN/CdKXRZCb8FeD+h3AcbjnFurA==}
+    peerDependencies:
+      '@types/react': ^18.0.0 || ^19.0.0
+      '@types/react-dom': ^18.0.0 || ^19.0.0
+      react: ^18.0.0 || ^19.0.0
+      react-docgen: ^8.0.2
+      react-docgen-typescript: ^2.2.2
+      react-dom: ^18.0.0 || ^19.0.0
+      storybook: ^11.0.2
+      typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
+      react-docgen:
+        optional: true
+      react-docgen-typescript:
         optional: true
 
   '@swc/helpers@0.5.24':
@@ -11496,6 +11517,18 @@ snapshots:
       typescript: 6.0.3
     transitivePeerDependencies:
       - supports-color
+
+  '@storybook/react@11.0.2(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.3(supports-color@5.5.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(typescript@6.0.3)':
+    dependencies:
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
+      storybook: 10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
+      typescript: 6.0.3
+    optionalDependencies:
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
+      react-docgen: 8.0.3(supports-color@5.5.0)
+      react-docgen-typescript: 2.4.0(typescript@6.0.3)
 
   '@swc/helpers@0.5.24': {}
 
