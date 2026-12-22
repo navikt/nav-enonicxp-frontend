@@ -261,8 +261,8 @@ catalogs:
       specifier: 2.16.0
       version: 2.16.0
     '@storybook/addon-docs':
-      specifier: 10.6.10
-      version: 10.6.10
+      specifier: 11.0.2
+      version: 11.0.2
     '@storybook/nextjs':
       specifier: 11.0.2
       version: 11.0.2
@@ -759,7 +759,7 @@ importers:
         version: 1.65.2
       '@storybook/addon-docs':
         specifier: 'catalog:'
-        version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
+        version: 11.0.2(@types/react@19.3.3)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
       '@storybook/nextjs':
         specifier: 'catalog:'
         version: 11.0.2(7356476ab9b9345667550b49e2a3a9a3)
@@ -3525,11 +3525,11 @@ packages:
   '@standard-schema/utils@0.3.0':
     resolution: {integrity: sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==}
 
-  '@storybook/addon-docs@10.6.10':
-    resolution: {integrity: sha512-gz4RJ4Db2JL4QuaeEeFSCtOUOKSdwXYcDqZstdBpOhaTf2QA2F1D6K0dLhfhsRhANkqyLXEQY8FF16AW/F26Jg==}
+  '@storybook/addon-docs@11.0.2':
+    resolution: {integrity: sha512-nnnMrGkfP9UdLhmo8dhqojI1A9Cdp+NNClB1BO7Q8ElGUCcr5wlBEqrGuNKVLqtsuN5YDgoBOptiPI+NH/+i0w==}
     peerDependencies:
-      '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-      storybook: ^10.6.10
+      '@types/react': ^18.0.0 || ^19.0.0
+      storybook: ^11.0.2
     peerDependenciesMeta:
       '@types/react':
         optional: true
@@ -11316,20 +11316,16 @@ snapshots:
 
   '@standard-schema/utils@0.3.0': {}
 
-  '@storybook/addon-docs@10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))':
+  '@storybook/addon-docs@11.0.2(@types/react@19.3.3)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.3.3)(react@19.3.1)
       '@storybook/icons': 2.1.0(react@19.3.1)
-      '@storybook/react-dom-shim': 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       storybook: 10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1)
-      ts-dedent: 2.3.0
       unplugin: 2.3.11
     optionalDependencies:
       '@types/react': 19.3.3
-    transitivePeerDependencies:
-      - '@types/react-dom'
 
   '@storybook/builder-webpack5@11.0.2(clean-css@5.3.3)(csso@5.0.5)(esbuild@0.28.2)(html-minifier-terser@6.1.0)(lightningcss@1.33.0)(postcss@8.5.35)(sharp@0.35.6(@types/node@26.6.11))(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(svgo@4.1.0)(typescript@6.0.3)(uglify-js@3.19.3)':
     dependencies:

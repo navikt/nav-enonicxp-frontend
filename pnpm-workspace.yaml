@@ -20,7 +20,7 @@ catalog:
   '@playwright/test': 1.65.2
   '@prometheus-io/client': 0.16.1
   '@reduxjs/toolkit': 2.16.0
-  '@storybook/addon-docs': 10.6.10
+  '@storybook/addon-docs': 11.0.2
   '@storybook/nextjs': 11.0.2
   '@storybook/react': 10.6.10
   '@testing-library/jest-dom': 6.9.1
