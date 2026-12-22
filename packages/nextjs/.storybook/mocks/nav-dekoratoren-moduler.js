@@ -7,4 +7,6 @@ export const getCurrentConsent = () => ({
 
 export const setParams = () => {};
 
+export const openChatbot = () => {};
+
 export const logAnalyticsEvent = () => Promise.resolve();

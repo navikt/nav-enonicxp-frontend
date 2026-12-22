@@ -1,4 +1,3 @@
-import { parse } from 'querystring';
 import { VideoData } from 'types/content-props/video';
 
 export type QbrickVideoProps = {
@@ -31,12 +30,9 @@ export const buildQbrickVideoPropsLegacy = (
         return null;
     }
 
-    const query = parse(url.split('?')[1]);
-    if (!query) {
-        return null;
-    }
-
-    const { accountId, mediaId, language } = query as Partial<QbrickVideoProps>;
+    const query = new URLSearchParams(url.split('?')[1]);
+    const accountId = query.get('accountId');
+    const mediaId = query.get('mediaId');
     if (!accountId || !mediaId) {
         return null;
     }
@@ -45,7 +41,7 @@ export const buildQbrickVideoPropsLegacy = (
         accountId,
         title,
         mediaId,
-        language,
+        language: query.get('language') ?? undefined,
         duration: 0,
         poster: undefined,
     };
