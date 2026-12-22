@@ -93,7 +93,7 @@ catalog:
   sass: 1.108.2
   schema-dts: 2.1.0
   sharp: 0.35.6
-  storybook: 10.6.10
+  storybook: 11.0.2
   storybook-addon-pseudo-states: 11.0.2
   swr: 2.5.1
   ts-jest: 29.4.15
