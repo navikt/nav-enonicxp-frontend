@@ -21,7 +21,7 @@ catalog:
   '@prometheus-io/client': 0.16.1
   '@reduxjs/toolkit': 2.16.0
   '@storybook/addon-docs': 11.0.2
-  '@storybook/nextjs': 10.6.10
+  '@storybook/nextjs': 11.0.2
   '@storybook/react': 10.6.10
   '@testing-library/jest-dom': 6.9.1
   '@testing-library/react': 16.3.3
@@ -57,7 +57,7 @@ catalog:
   eslint-plugin-prettier: 5.5.7
   eslint-plugin-react: 7.37.5
   eslint-plugin-react-hooks: 6.1.0
-  eslint-plugin-storybook: 10.6.10
+  eslint-plugin-storybook: 11.0.2
   express: 5.3.0
   express-prom-bundle: 9.0.0
   fuse.js: 7.5.0
