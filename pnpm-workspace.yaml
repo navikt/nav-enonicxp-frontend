@@ -20,8 +20,8 @@ catalog:
   '@playwright/test': 1.65.2
   '@prometheus-io/client': 0.16.1
   '@reduxjs/toolkit': 2.16.0
-  '@storybook/addon-docs': 10.6.10
-  '@storybook/nextjs': 10.6.10
+  '@storybook/addon-docs': 11.0.2
+  '@storybook/nextjs': 11.0.2
   '@storybook/react': 10.6.10
   '@testing-library/jest-dom': 6.9.1
   '@testing-library/react': 16.3.3
@@ -94,7 +94,7 @@ catalog:
   schema-dts: 2.1.0
   sharp: 0.35.6
   storybook: 11.0.2
-  storybook-addon-pseudo-states: 10.6.10
+  storybook-addon-pseudo-states: 11.0.2
   swr: 2.5.1
   ts-jest: 29.4.15
   typescript: 6.0.3
