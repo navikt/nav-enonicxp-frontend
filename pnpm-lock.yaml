@@ -267,8 +267,8 @@ catalogs:
       specifier: 11.0.2
       version: 11.0.2
     '@storybook/react':
-      specifier: 10.6.10
-      version: 10.6.10
+      specifier: 11.0.2
+      version: 11.0.2
     '@testing-library/jest-dom':
       specifier: 6.9.1
       version: 6.9.1
@@ -765,7 +765,7 @@ importers:
         version: 11.0.2(7356476ab9b9345667550b49e2a3a9a3)
       '@storybook/react':
         specifier: 'catalog:'
-        version: 10.6.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(supports-color@5.5.0)(typescript@6.0.3)
+        version: 11.0.2(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-docgen-typescript@2.4.0(typescript@6.0.3))(react-docgen@8.0.3(supports-color@5.5.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))(typescript@6.0.3)
       '@testing-library/jest-dom':
         specifier: 'catalog:'
         version: 6.9.1
