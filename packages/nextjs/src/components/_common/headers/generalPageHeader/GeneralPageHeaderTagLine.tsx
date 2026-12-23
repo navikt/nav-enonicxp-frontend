@@ -26,7 +26,7 @@ export const GeneralPageHeaderTagLine = ({ tagLine }: Props) => {
         if (audience._selected !== Audience.PROVIDER) {
             return [];
         }
-        return audience[audience._selected].provider_audience;
+        return audience[audience._selected]?.provider_audience;
     };
 
     const buildAudienceAffirmation = () => {
