@@ -6,7 +6,7 @@ type ExternalOption = {
     externalUrl?: string;
 };
 type InternalOption = {
-    internalContent: {
+    internalContent?: {
         _path: string;
     };
 };

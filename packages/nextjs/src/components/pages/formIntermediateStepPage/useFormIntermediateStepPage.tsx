@@ -33,7 +33,7 @@ const resolveStepUrl = ({
             };
         }
         case 'internal': {
-            const path = step.nextStep.internal?.internalContent._path;
+            const path = step.nextStep.internal?.internalContent?._path;
             return {
                 ...step,
                 href: path ? stripXpPathPrefix(path) : undefined,
